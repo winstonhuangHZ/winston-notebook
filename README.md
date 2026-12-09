@@ -75,14 +75,3 @@ coverAlt: "封面图片描述"
 网站名称、简介等位于 `src/lib/site.ts`；部署域名与 GitHub Pages 子路径位于 `astro.config.mjs`。如果更改仓库名称或配置自定义域名，记得同步检查这些配置、图片路径插件和 `public/robots.txt`。
 
 PDF 页面预览使用 [Mozilla PDF.js](https://mozilla.github.io/pdf.js/)，采用 Apache-2.0 许可；构建时会同时复制其许可文件。
-
-
-## 支持项目
-
-如果这个项目对您有帮助，欢迎自愿支持我的工作。
-
-![Bitcoin 打赏二维码](assets/bitcoin-support.png)
-
-Bitcoin 地址：`bc1qefmn3yq5gyyjq38yxhln34adcv46wmsx4ervvs`
-
-[使用 Bitcoin 钱包打赏](bitcoin:bc1qefmn3yq5gyyjq38yxhln34adcv46wmsx4ervvs)
